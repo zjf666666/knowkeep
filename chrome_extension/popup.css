@@ -1,0 +1,18 @@
+body {
+  width: 330px;
+  margin: 0;
+  padding: 16px;
+  color: #202124;
+  font: 14px/1.5 Arial, "Microsoft YaHei", sans-serif;
+}
+h1 { margin: 0 0 8px; font-size: 17px; }
+.hint, .foot { color: #5f6368; font-size: 12px; }
+#status {
+  margin-top: 12px;
+  padding: 11px;
+  border-radius: 8px;
+  background: #f1f3f4;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.foot { margin-bottom: 0; }

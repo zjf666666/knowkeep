@@ -1,0 +1,38 @@
+# Local credentials and machine configuration
+local_token.txt
+chrome_extension/config.js
+.env
+.env.*
+!.env.example
+
+# Captured conversations, extracted knowledge, and runtime state
+data/
+obsidian_output/
+markdown_inbox/
+rules_state.json
+rules_review_queue.json
+rules_reminder.json
+rules_analysis_state.json
+rules_analysis_prompt.md
+pi-inputs/personal-knowledge-capture/capture_state.json
+pi-inputs/personal-knowledge-capture/.capture-cache/
+*.sqlite3*
+*.log
+*.lock
+*.tmp
+
+# Local analysis inputs, debugging evidence, and previews
+pref_parts/
+template_preview_*/
+user_messages_corpus.txt
+obsidian-pi-brief.md
+pi-inputs/personal-knowledge-capture/root_cause_evidence.txt
+.codex-pi-*
+
+# Python and editor caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/

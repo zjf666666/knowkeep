@@ -1,0 +1,67 @@
+chrome_extension/background.js
+  s_0b4ab5d6b5e32e::t_00313f5af9ae23 1-97
+chrome_extension/manifest.json
+  s_ebd28c3e534396::t_49f985f7452aa4 1-29
+chrome_extension/popup.css
+  s_ebd28c3e534396::t_2baeb668b00f4e 1-18
+chrome_extension/popup.html
+  s_ebd28c3e534396::t_4a18ef4d4701b6 1-18
+chrome_extension/popup.js
+  s_ebd28c3e534396::t_c9b35209ccd4ed 1-30
+pi_session_capture.py
+  s_1bcf2841db60cd::t_ae315d27828924 1-356
+.gitignore
+  s_6cac281daee426::t_2301146320d945 1-38
+README.md
+  s_6cac281daee426::t_45dcac27206b21 1-73
+chrome_extension/config.example.js
+  s_6cac281daee426::t_208a641743bc22 1-3
+extract_user_messages.py
+  s_6cac281daee426::t_e66ccf2336c381 1-79
+pi-inputs/personal-knowledge-capture/SKILL.md
+  s_6cac281daee426::t_ea91459030506f 1-135
+sync_pi_rules.py
+  s_6cac281daee426::t_5816b6eff53b63 1-1141
+test_obsidian_client.py
+  s_6cac281daee426::t_8fa0031c7cf2cc 1-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "94d78474ca5eb78f9e2a0627af7eaae1c180c25d",
+  "prompts": {},
+  "sessions": {
+    "s_0b4ab5d6b5e32e": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a18b73-9c36-7773-8892-4874c1994699",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "zhengjunfeng1 <zhengjunfeng1@ruijie.com.cn>"
+    },
+    "s_1bcf2841db60cd": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1e856-4089-71f0-a2a3-1d8c2e5985a1",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "zhengjunfeng1 <zhengjunfeng1@ruijie.com.cn>"
+    },
+    "s_6cac281daee426": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2d2-348e-7200-81f8-f7711bee44ae",
+        "model": "unknown"
+      },
+      "human_author": "zhengjunfeng1 <zhengjunfeng1@ruijie.com.cn>"
+    },
+    "s_ebd28c3e534396": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1bf1e-fbc6-724b-9ceb-dede776ebf1b",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "zhengjunfeng1 <zhengjunfeng1@ruijie.com.cn>"
+    }
+  }
+}

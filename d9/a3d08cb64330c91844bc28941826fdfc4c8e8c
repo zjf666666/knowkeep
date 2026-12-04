@@ -1,0 +1,91 @@
+knowledge_context.py
+  s_fd9c8a4f41abc4::t_2abaaa94374e10 1-89
+knowledge_merge.py
+  s_fd9c8a4f41abc4::t_cea81d7d9512f3 8,16,31,33,77-82
+pi-inputs/personal-knowledge-capture/SKILL.md
+  s_fd9c8a4f41abc4::t_56eb9533e90588 14,30-42,57,73-81,84-85,142
+pi_session_capture.py
+  s_1bcf2841db60cd::t_d2c06a74d2e896 12,104-110,154,160-218,221-237,240,254,262-272,276-279,305-312,316,321,325-331,333-349,452
+test_knowledge_context.py
+  s_fd9c8a4f41abc4::t_f4de38dad0dd5b 1-168
+.gitignore
+  s_6cac281daee426::t_8ae836744617ac 27-33,41
+install_pi_rules_watcher.ps1
+  s_23d8e7583c9fc2::t_179dabd14084ea 16-17
+knowkeep_oss/__init__.py
+  s_51e541038358fd::t_26944642231178 1-3
+knowkeep_oss/config.py
+  s_51e541038358fd::t_e438118d906282 1-28
+knowkeep_oss/extractor.py
+  s_51e541038358fd::t_6f928d4ecaaf39 1-254
+knowkeep_oss/model_adapter.py
+  s_51e541038358fd::t_b8d1807c953980 1-531
+knowkeep_oss/schemas.py
+  s_4bf253c00ae278::t_30db0f863ded20 1-142
+knowkeep_oss/session_loader.py
+  s_51e541038358fd::t_91b1108a673d9c 1-90
+knowkeep_oss/tests/test_oss_pipeline.py
+  s_51e541038358fd::t_f51c6c01e225b6 1-994
+knowkeep_oss/vault_store.py
+  s_51e541038358fd::t_de79254b3bc7f4 1-756
+run_oss_capture.py
+  s_4bf253c00ae278::t_efd2b948f5cf17 1-436
+test_daily_check.py
+  s_23d8e7583c9fc2::t_eefd9d317deb7d 1-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d9a3d08cb64330c91844bc28941826fdfc4c8e8c",
+  "prompts": {},
+  "sessions": {
+    "s_1bcf2841db60cd": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1e856-4089-71f0-a2a3-1d8c2e5985a1",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "zhengjunfeng1 <zhengjunfeng1@ruijie.com.cn>"
+    },
+    "s_23d8e7583c9fc2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20623-4fc4-75b2-9b4f-550645920eb9",
+        "model": "unknown"
+      },
+      "human_author": "zhengjunfeng1 <zhengjunfeng1@ruijie.com.cn>"
+    },
+    "s_4bf253c00ae278": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23138-3e66-7350-ac7e-b39197950dfb",
+        "model": "unknown"
+      },
+      "human_author": "zhengjunfeng1 <zhengjunfeng1@ruijie.com.cn>"
+    },
+    "s_51e541038358fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b88-1e6f-73c0-afde-c90f9ef6ae03",
+        "model": "unknown"
+      },
+      "human_author": "zhengjunfeng1 <zhengjunfeng1@ruijie.com.cn>"
+    },
+    "s_6cac281daee426": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2d2-348e-7200-81f8-f7711bee44ae",
+        "model": "unknown"
+      },
+      "human_author": "zhengjunfeng1 <zhengjunfeng1@ruijie.com.cn>"
+    },
+    "s_fd9c8a4f41abc4": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a11958-8c74-7cfc-a286-ea3ed61d84cb",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "zhengjunfeng1 <zhengjunfeng1@ruijie.com.cn>"
+    }
+  }
+}

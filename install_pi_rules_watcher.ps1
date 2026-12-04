@@ -13,6 +13,8 @@ if (-not (Test-Path -LiteralPath $Script)) {
 }
 
 $PythonExe = if ([string]::IsNullOrWhiteSpace($Python)) { (Get-Command python).Source } else { $Python }
+$WindowlessPython = Join-Path (Split-Path -Parent $PythonExe) "pythonw.exe"
+if (Test-Path -LiteralPath $WindowlessPython) { $PythonExe = $WindowlessPython }
 $Action = New-ScheduledTaskAction `
     -Execute $PythonExe `
     -Argument "`"$Script`" daily-check" `

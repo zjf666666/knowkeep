@@ -24,6 +24,13 @@ pi-inputs/personal-knowledge-capture/.capture-cache/
 # Local analysis inputs, debugging evidence, and previews
 pref_parts/
 template_preview_*/
+obsidian_preview_oss/
+knowkeep_oss/state/
+backup/
+assets/
+knowkeep_share.html
+test/no-file-context/
+test/normal/
 user_messages_corpus.txt
 obsidian-pi-brief.md
 pi-inputs/personal-knowledge-capture/root_cause_evidence.txt
@@ -31,6 +38,7 @@ pi-inputs/personal-knowledge-capture/root_cause_evidence.txt
 
 # Python and editor caches
 __pycache__/
+.pytest_cache/
 *.py[cod]
 .venv/
 venv/

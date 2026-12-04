@@ -5,7 +5,7 @@ import re
 import stat
 from pathlib import Path, PureWindowsPath
 
-NON_TOPIC = re.compile(r"增量候选-|^Pi协作规则$|总览$|索引$|导航$|首页$|使用说明$")
+NON_TOPIC = re.compile(r"增量候选-|项目进展候选-|^Pi协作规则$|总览$|索引$|导航$|首页$|使用说明$")
 
 
 def split_entries(kind, content):
@@ -13,6 +13,7 @@ def split_entries(kind, content):
         "个人偏好": r"(?m)^\*\*主题\*\*[：:]",
         "个人想法": r"(?m)^\d+\. ",
         "主题知识": r"(?m)^(#{1,6})[ \t]+",
+        "项目进展": r"(?m)^(#{1,6})[ \t]+",
     }
     matches = []
     fence = ""
@@ -27,9 +28,9 @@ def split_entries(kind, content):
         elif not fence:
             match = re.match(patterns[kind], line)
             if match:
-                matches.append((offset, len(match[1]) if kind == "主题知识" else 0))
+                matches.append((offset, len(match[1]) if kind in ("主题知识", "项目进展") else 0))
         offset += len(line)
-    if kind == "主题知识" and matches:
+    if kind in ("主题知识", "项目进展") and matches:
         level = min(depth for _, depth in matches)
         matches = [(start, depth) for start, depth in matches if depth == level]
     if not matches:
@@ -73,8 +74,12 @@ def inventory(folder, excluded):
             continue
         if path.is_file():
             with path.open(encoding="utf-8-sig") as stream:
-                headings = re.findall(r"(?m)^(?:#{1,6} +|\*\*主题\*\*[：:])(.+)", stream.read(12000))
-            notes.append({"id": len(notes) + 1, "path": relative, "headings": headings[:24]})
+                content = stream.read(12000)
+                if re.search(r"(?m)^type:[ \t]*preference-index[ \t]*$", content):
+                    continue
+                headings = re.findall(r"(?m)^(?:#{1,6} +|\*\*主题\*\*[：:])(.+)", content)
+                scopes = re.findall(r"(?m)^- (?:适用：|\*\*范围\*\*：)(.+)", content)
+            notes.append({"id": len(notes) + 1, "path": relative, "headings": headings[:24], "scopes": scopes[:24]})
     return notes
 
 
